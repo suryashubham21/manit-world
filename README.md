@@ -76,6 +76,7 @@ Then open http://localhost:8000.
 | 3D engine | three.js, MIT licence (`vendor/THREE_LICENSE.txt`) |
 | People and their movements | Microsoft Rocketbox, MIT licence |
 | Leaves, bark, ground and wall surfaces | Open-licence photographs, listed in [CREDITS.md](CREDITS.md) |
+| Emblem on the buildings | Property of MANIT Bhopal, shown as it stands on campus; see [CREDITS.md](CREDITS.md) |
 | Songs | Open Lo-Fi (CC0), the 0 A.D. soundtrack by Wildfire Games (CC BY-SA 3.0) and two pieces composed in code for this project, all listed in [CREDITS.md](CREDITS.md) |
 
 Buildings were modelled by eye from reference photographs, none of which are included.
