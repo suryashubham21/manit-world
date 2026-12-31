@@ -21,6 +21,7 @@ A walkable 3D world of the MANIT Bhopal campus that opens in a browser. No app, 
 - **Attend a real class:** sun and shade in the Architecture studio, bending of beams in Mechanical Engineering, with the lesson drawn on the board and questions at the end
 - **Go to the big events:** walk the stage at your convocation and keep the photo, MAFFICK with a DJ night and a band you can play in, the cultural evening, Garba with four hundred dancers, Diwali at the lake
 - **Walk with friends:** send an invitation link, meet on the campus, chat, dance and join the same event. The browsers connect directly, no account is needed
+- **Use the phone in your hand:** a batch group that writes to you, calls from home, the timetable and your attendance
 - **Send a postcard:** stand anywhere, write a line and share a link that puts your friend on the same spot at the same hour
 - **Do the things we actually did:** midnight Maggi, proxy attendance, submission rush, jury and viva, antakshari on the roof, batch photo, Holi
 - **Sit down with your plate:** order at a canteen, find a table and let a friend join you
@@ -37,6 +38,7 @@ A walkable 3D world of the MANIT Bhopal campus that opens in a browser. No app, 
 | Drag | Look around | P | Photo mode |
 | E | Use, sit, talk | Esc | Settings |
 | R | Campus Radio | N | Next song |
+| U | Phone | K | Postcard |
 
 Best on a laptop with Chrome or Edge. The first opening loads up to about 30 MB. If it feels slow, lower the picture quality in Settings.
 
