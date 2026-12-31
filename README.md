@@ -20,6 +20,8 @@ A walkable 3D world of the MANIT Bhopal campus that opens in a browser. No app, 
 - **Live a college day:** sit in a lecture or a design studio, eat in the mess, study in the library, work on a lathe
 - **Attend a real class:** sun and shade in the Architecture studio, bending of beams in Mechanical Engineering, with the lesson drawn on the board and questions at the end
 - **Go to the big events:** walk the stage at your convocation and keep the photo, MAFFICK with a DJ night and a band you can play in, the cultural evening, Garba with four hundred dancers, Diwali at the lake
+- **Walk with friends:** send an invitation link, meet on the campus, chat, dance and join the same event. The browsers connect directly, no account is needed
+- **Send a postcard:** stand anywhere, write a line and share a link that puts your friend on the same spot at the same hour
 - **Do the things we actually did:** midnight Maggi, proxy attendance, submission rush, jury and viva, antakshari on the roof, batch photo, Holi
 - **Sit down with your plate:** order at a canteen, find a table and let a friend join you
 - **Listen to Campus Radio** while you walk, with stations for chai, rain, night and riding, or play songs from your own computer
